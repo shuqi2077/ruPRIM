@@ -29,7 +29,7 @@ full = ["extended", "device-primitives"]
 
 [dependencies]
 bytemuck = { version = "1.16.1", optional = true }
-ruda = { version = "0.1.61", path = "../ruda", default-features = false }
+ruda = { version = "0.1.62", path = "../ruda", default-features = false }
 half = { version = "=2.7.1", features = ["alloc", "num-traits", "serde"] }
 
 [dev-dependencies]
@@ -40,7 +40,7 @@ unsafe_code = "deny"
 
 [dependencies.ruda-kernel]
 path = "../ruda-kernel"
-version = "0.1.59"
+version = "0.1.60"
 default-features = false
 features = ["kernel-ir"]
 optional = true
@@ -66,7 +66,7 @@ optional = true
 
 [dependencies.ruda-test-utils]
 path = "../ruda-test-utils"
-version = "0.3.0"
+version = "0.3.1"
 default-features = false
 optional = true
 
@@ -89,7 +89,7 @@ required-features = ["kernel-ir", "cpu-reference"]
 
 [dependencies.ruda-core]
 path = "../ruda-core"
-version = "0.1.14"
+version = "0.1.15"
 default-features = false
 features = ["tensor"]
 optional = true
